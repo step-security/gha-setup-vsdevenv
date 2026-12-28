@@ -1,9 +1,5 @@
 # Lines that start with '#' are comments.
 
 # build output
-<<<<<<< 3e293ca71062e2bf8773ae371769cebe6065b309
 node_modules/
-=======
-/node_modules/
-/dist/
->>>>>>> 12c09e35e4a8c377e4ae3f962ffc49b264b5dce8
+.idea
