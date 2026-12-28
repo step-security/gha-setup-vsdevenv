@@ -1,19 +1,34 @@
 {
-  "name": "gha-setup-vsdevenv",
+  "name": "@step-security/gha-setup-vsdevenv",
+  "private": true,
   "version": "6.0.0",
   "description": "Setup VS dev environment for GitHub Actions",
   "main": "dist/index.js",
   "author": "step-security",
+  "publisher": "step-security",
   "license": "MIT",
   "scripts": {
     "build": "ncc build index.js -o dist"
   },
   "dependencies": {
     "@actions/core": "^1.10.0",
-    "axios": "^1.13.4"
+    "prettier": "^3.5.3",
+    "axios": "^1.23.0"
   },
   "devDependencies": {
     "@vercel/ncc": "^0.38.3",
     "prettier": "^3.5.3"
+  },
+  "homepage": "https://github.com/step-security/gha-setup-vsdevenv#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/step-security/gha-setup-vsdevenv.git"
+  },
+  "bugs": {
+    "url": "https://github.com/step-security/gha-setup-vsdevenv/issues"
+  },
+  "engines": {
+    "node": ">=24",
+    "npm": ">=11"
   }
 }
