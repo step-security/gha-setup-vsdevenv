@@ -42,8 +42,8 @@ Usage Example
 ```yaml
 jobs:
   build:
-    - uses: actions/checkout@v6
-    - uses: step-security/gha-setup-vsdevenv@v6
+    - uses: actions/checkout@v7
+    - uses: step-security/gha-setup-vsdevenv@v7
     - run: |
         mkdir build
         cd build

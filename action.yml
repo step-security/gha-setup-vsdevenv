@@ -1,4 +1,5 @@
 name: 'Setup VS Dev Environment'
+author: step-security
 description: 'Sets VS dev environment variables and PATH via devenv (like vcvarsall) for using msbuild, cl.exe, link.exe, etc.'
 branding:
   icon: 'code'
